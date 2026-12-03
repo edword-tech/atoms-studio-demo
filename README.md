@@ -2,6 +2,12 @@
 
 一个免注册、可体验的 AI 应用生成工作台。输入想法后，团队生成单文件网页，可交互预览、继续修改、查看历史版本和导出代码。
 
+## 在线体验与源码
+
+- [在线版本](https://1flnmws.pub.atoms.world/?share_id=share_6fe4563e-e0a1-40eb-aa66-2edecdb75959)
+- [GitHub 源码](https://github.com/edword-tech/atoms-studio-demo)
+- [架构说明与架构图](docs/architecture.md)
+
 ## 快速开始
 
 无需安装依赖。在项目目录运行：
@@ -32,8 +38,8 @@ python3 -m http.server 8000 --directory dist
 
 ## 提交信息
 
-- 在线体验：部署完成后填写公开 URL。
-- GitHub 源码：推送公开仓库后填写 URL。
+- 在线体验：[打开 Demo](https://1flnmws.pub.atoms.world/?share_id=share_6fe4563e-e0a1-40eb-aa66-2edecdb75959)。
+- GitHub 源码：[atoms-studio-demo](https://github.com/edword-tech/atoms-studio-demo)。
 - 文档：本 README 可作为笔试说明，附在提交文档中。
 
 参考：[Atoms 官网](https://atoms.dev/)；题目提供的文档站在开发环境无法访问。
